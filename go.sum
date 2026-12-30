@@ -84,6 +84,8 @@ github.com/ebitengine/purego v0.10.1 h1:dewVBCBT2GaMu1SrNTYxQhgQBethzfhiwvZiLGP/
 github.com/ebitengine/purego v0.10.1/go.mod h1:iIjxzd6CiRiOG0UyXP+V1+jWqUXVjPKLAI0mRfJZTmQ=
 github.com/failsafe-go/failsafe-go v0.9.8 h1:NzahTEc+vg6FqCJV0Sy9mgwcaCemB81c8iSHWTF/urU=
 github.com/failsafe-go/failsafe-go v0.9.8/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
+github.com/failsafe-go/failsafe-go v0.9.9 h1:UrufRz2LwvuWQHntg4xM7DaOhOhQkoYLTdF7vEV/sNw=
+github.com/failsafe-go/failsafe-go v0.9.9/go.mod h1:wMKUFRbxxjWwvwhJttSiim9BaQssrlZV4lk0IwPkwUc=
 github.com/fatih/color v1.13.0/go.mod h1:kLAiJbzzSOZDVNGyDpeOxJ47H46qBXwg5ILebYFFOfk=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
 github.com/fatih/color v1.19.0/go.mod h1:zNk67I0ZUT1bEGsSGyCZYZNrHuTkJJB+r6Q9VuMi0LE=
@@ -296,6 +298,8 @@ github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.1 h1:Lqbmyf
 github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.1/go.mod h1:QDHXSdR+WZA53kGtGnNEeWaVTVQx6iHybGFmjg3Aifg=
 github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.2 h1:ZrN2qmeOilCxR2OkkTWo1g7Ui5Q6rqgcpLd2f2Irr/k=
 github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.2/go.mod h1:8srjr547EMDsRT4PM9iBGIbVdv/tySJMBaGYs5H/auw=
+github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.3 h1:5S0rl6wHW1ad3r3Pa1drIBnH32OzkFNGWen6JACWoAw=
+github.com/netcracker/qubership-core-lib-go-bg-state-monitor/v2 v2.8.3/go.mod h1:fXP9N/XgCryP+zpHaYw61vapzTKfsNraBQ0JY6fadpI=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.11.1 h1:9QkHGcSG1wtZABS5iA1QwHu05ZrSe0wWs+gwRHYU35E=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.11.1/go.mod h1:OpLVIrCcV3IY06MZ7qWkmW91+79lY/YBD04sDC3nTQI=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.12.0 h1:xE8dTMjeHBzWf9Uj0k6DVoYGKJiBfX1a0I9c+sj1h00=
@@ -304,6 +308,8 @@ github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.0 h1:q6K3B/TYet2
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.0/go.mod h1:SxslqLgfbVj0mKVOHl+XxeT5lFYDurQJRs5EIwQYxak=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.1 h1:jbLx0OgOYgiCsK8GOOv2MfzEGVHsUOoNXmGsxRo7zmY=
 github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.1/go.mod h1:TpLOJSPS7+z+37gHpcmgSzQwbkQWGdy/aF+T3mtGIsw=
+github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.2 h1:mCie0JRUgOQwgubKRLHoxdpMWbzugGSOR3i7dHWXEX4=
+github.com/netcracker/qubership-core-lib-go-rest-utils/v2 v2.13.2/go.mod h1:CSN9Um/eNdCq8VhEWkBHFDABtpXs1XHw+V5ch8ixDBU=
 github.com/netcracker/qubership-core-lib-go/v3 v3.15.4 h1:RmeHgEBSH84mpyOGNFbOhL0ZDnkDWw373w3opH0wt0k=
 github.com/netcracker/qubership-core-lib-go/v3 v3.15.4/go.mod h1:MGbMUoPz1vPVru5YZ4U64Q3GdPJLgHY+81y4aU79AXc=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.0 h1:awDLA+pkvn0w6xFULibKlL/TNqEdzYC81NILZtjzcNc=
@@ -312,6 +318,8 @@ github.com/netcracker/qubership-core-lib-go/v3 v3.16.1 h1:oeQCrKmWiMxsXU71eNumQ/
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.1/go.mod h1:RLxgpe4zmJqeK1M23fpr/gbGX3QW4DP2m5ETQXnfk1I=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2 h1:y/z9plnnvidytY1ApSDQOty0Lp2JqiGAeWH98QPhm1c=
 github.com/netcracker/qubership-core-lib-go/v3 v3.16.2/go.mod h1:x2NGSiR8Jmbkuaqzn0/Uw1N1Hg3oIZEfPUNaR6naxO0=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3 h1:+fPUMMf1YoVexs/cDVZgkH1WHsctbQQehZu1jnRyjr8=
+github.com/netcracker/qubership-core-lib-go/v3 v3.16.3/go.mod h1:xh9OFxZR3lRP3sVf4taX8N0SdzeIvpdhFgOEp/N43Dk=
 github.com/opencontainers/go-digest v1.0.0 h1:apOUWs51W5PlhuyGyz9FCeeBIOUDA/6nW8Oi/yOhh5U=
 github.com/opencontainers/go-digest v1.0.0/go.mod h1:0JzlMkj0TRzQZfJkVvzbP0HBR3IKzErnv2BNG4W4MAM=
 github.com/opencontainers/image-spec v1.1.1 h1:y0fUlFfIZhPF1W537XOLg0/fcx6zcHCJwooC2xJA040=
